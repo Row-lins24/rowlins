@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jerry Rowlins — Full Stack Developer, UI/UX Designer, 3D Artist and Founder of Amazani. CS student at Dedan Kimathi University, Nairobi." />
+  <meta property="og:title" content="Jerry Rowlins — Digital Craftsman" />
+  <meta property="og:description" content="Developer. Designer. Artist. Founder of Amazani fashion brand. Based in Nairobi, Kenya." />
+  <meta property="og:type" content="website" />
+  <title>Jerry Rowlins — Digital Craftsman & Creative Soul</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Film Grain -->
+  <div class="grain" aria-hidden="true"></div>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════ NAV ══════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">JR<span><img src="images/#drawing #beauty #pencildrawing.jpeg" alt="Jerry Rowlins" srcset="" style="width: 100%; height: 100%; object-fit: cover;"></span></a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#about"    class="nav-link">About</a></li>
+      <li><a href="#skills"   class="nav-link">Craft</a></li>
+      <li><a href="#projects" class="nav-link">Works</a></li>
+      <li><a href="#amazani"  class="nav-link">Amazani</a></li>
+      <li><a href="#passions" class="nav-link">Passions</a></li>
+      <li><a href="#contact"  class="nav-link nav-cta">Hire Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════ HERO ══════════════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-word">JERRY</div>
+      <div class="hero-orb orb-a"></div>
+      <div class="hero-orb orb-b"></div>
+      <div class="hero-orb orb-c"></div>
+    </div>
+
+    <div class="hero-body">
+      <p class="hero-badge reveal">
+        <span class="badge-pulse"></span>
+        Open to Collaboration · Nairobi, Kenya
+      </p>
+
+      <h1 class="hero-h1 reveal">
+        <span>Where Code</span>
+        <em>meets canvas,</em>
+        <span>and pixels</span>
+        <em>tell stories.</em>
+      </h1>
+
+      <p class="hero-intro reveal">
+        I am <strong>Jerry Rowlins</strong> — builder of digital worlds, weaver
+        of visual poetry. CS student at Dedan Kimathi University by day;
+        developer, designer, and dreamer around the clock.
+      </p>
+
+      <div class="hero-btns reveal">
+        <a href="#projects" class="btn btn-primary">View My Works</a>
+        <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+      </div>
+
+      <div class="hero-counters reveal">
+        <div class="hc">
+          <b>3+</b><span>Live Projects</span>
+        </div>
+        <div class="hc-sep"></div>
+        <div class="hc">
+          <b>5+</b><span>Disciplines</span>
+        </div>
+        <div class="hc-sep"></div>
+        <div class="hc">
+          <b>1</b><span>Fashion Brand</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stamp" aria-hidden="true">
+      <span>Est.</span><strong>2024</strong><span>KE</span>
+    </div>
+
+    <div class="hero-scroll" aria-label="Scroll indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ MARQUEE ══════════════════════════ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-inner">
+      <span>Web Design</span><i>✦</i>
+      <span>UI/UX</span><i>✦</i>
+      <span>Blender</span><i>✦</i>
+      <span>3D Modelling</span><i>✦</i>
+      <span>Video Editing</span><i>✦</i>
+      <span>Photography</span><i>✦</i>
+      <span>Fashion</span><i>✦</i>
+      <span>Poetry</span><i>✦</i>
+      <span>JavaScript</span><i>✦</i>
+      <span>Amazani</span><i>✦</i>
+      <span>Web Design</span><i>✦</i>
+      <span>UI/UX</span><i>✦</i>
+      <span>Blender</span><i>✦</i>
+      <span>3D Modelling</span><i>✦</i>
+      <span>Video Editing</span><i>✦</i>
+      <span>Photography</span><i>✦</i>
+      <span>Fashion</span><i>✦</i>
+      <span>Poetry</span><i>✦</i>
+      <span>JavaScript</span><i>✦</i>
+      <span>Amazani</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════ ABOUT ══════════════════════════ -->
+  <section id="about" class="section about">
+    <div class="wrap">
+      <div class="eyebrow reveal">
+        <span class="ey-num">01</span>
+        <span class="ey-line"></span>
+        <span class="ey-label">The Story</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <div class="photo-frame">
+            <div class="photo-inner">
+              <span class="photo-initials">JR</span>
+              <!--  🖼 Replace the block above with your photo:
+                    <img src="images/jerry.jpg" alt="Jerry Rowlins" /> -->
+            </div>
+            <span class="photo-tag">Nairobi · Kenya</span>
+          </div>
+          <div class="photo-deco" aria-hidden="true">
+            <div class="deco-ring"></div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h2 class="s-title reveal">
+            A mind that refuses<br/><em>to live in one box.</em>
+          </h2>
+
+          <p class="body reveal">
+            Born from the red dust and green hills of Kenya, raised on the internet's
+            infinite canvas — I am Jerry Rowlins, a Computer Science student at
+            Dedan Kimathi University who decided long ago that lines of code are just
+            another form of poetry. Every semicolon a breath. Every function a small act of will.
+          </p>
+
+          <p class="body reveal">
+            I build things that breathe. Interfaces that feel like the first page of a
+            beloved novel. Experiences that pull you in like a melody you've somehow
+            always known. My work lives at the crossroads of technology and art —
+            where a button's hover state can carry the weight of an emotion.
+          </p>
+
+          <p class="body reveal">
+            When I'm not sculpting pixels I'm sculpting fabric — through my brand
+            <strong>Amazani</strong>, I tell stories of identity, vintage soul, and African
+            modernity. Behind the lens, I chase light. On the page, I chase truth.
+          </p>
+
+          <div class="chip-row reveal">
+            <span>CS Student · DeKUT</span>
+            <span>Web Developer</span>
+            <span>UI/UX Designer</span>
+            <span>3D Artist</span>
+            <span>Fashion Founder</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ SKILLS ══════════════════════════ -->
+  <section id="skills" class="section skills">
+    <div class="wrap">
+      <div class="eyebrow reveal">
+        <span class="ey-num">02</span>
+        <span class="ey-line"></span>
+        <span class="ey-label">The Craft</span>
+      </div>
+
+      <h2 class="s-title centered reveal">Many tools,<br/><em>one vision.</em></h2>
+
+      <div class="skill-grid">
+        <div class="skill-card reveal" data-delay="0">
+          <span class="sk-icon">◈</span>
+          <h3>Design & Visual</h3>
+          <p>Like a painter who learned to dream in wireframes — I craft interfaces
+          as intentional as brushstrokes, as warm as morning light through old curtains.</p>
+          <ul>
+            <li>UI / UX Design</li><li>Web Design</li><li>Figma</li><li>Mockups</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal" data-delay="100">
+          <span class="sk-icon">◉</span>
+          <h3>3D & Motion</h3>
+          <p>In Blender's infinite dark space, I breathe life into geometry. Every render
+          a small act of creation — light and shadow dancing on surfaces born from nothing.</p>
+          <ul>
+            <li>Blender</li><li>3D Modelling</li><li>Video Editing</li><li>Animation</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal" data-delay="200">
+          <span class="sk-icon">⌨</span>
+          <h3>Development</h3>
+          <p>Code is the architecture of ideas. With every function, every loop —
+          I build a house where experiences can live and visitors can wander freely.</p>
+          <ul>
+            <li>HTML / CSS</li><li>JavaScript</li><li>Responsive Design</li><li>E-Commerce</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal" data-delay="300">
+          <span class="sk-icon">⚙</span>
+          <h3>Toolbox</h3>
+          <p>The craftsman knows his tools the way a musician knows her instrument —
+          not just what they do, but what they sing when played with intention.</p>
+          <ul>
+            <li>VS Code</li><li>Git</li><li>GitHub</li><li>CLI</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tools reveal">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Blender</span>
+        <span>VS Code</span><span>Git & GitHub</span><span>Figma</span><span>Video Editing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ PROJECTS ══════════════════════════ -->
+  <section id="projects" class="section projects">
+    <div class="wrap">
+      <div class="eyebrow reveal">
+        <span class="ey-num">03</span>
+        <span class="ey-line"></span>
+        <span class="ey-label">The Works</span>
+      </div>
+
+      <h2 class="s-title reveal">Things I built<br/><em>with my own hands.</em></h2>
+
+      <!-- E-Commerce -->
+      <div class="proj-row reveal" data-delay="0">
+        <div class="proj-info">
+          <div class="proj-head">
+            <span class="proj-n">01</span>
+            <span class="proj-tag">E-Commerce Platform</span>
+          </div>
+          <h3 class="proj-title">The Digital Marketplace</h3>
+          <p class="body">
+            A full e-commerce experience built from first principles — a storefront that breathes
+            like a living bazaar. Products displayed with the care of a gallery; checkout flows as
+            smooth as a whispered promise. Cart management, product filtering, and responsive design
+            woven together like threads in fine cloth. It does not merely sell; it seduces.
+          </p>
+          <div class="proj-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#" class="proj-link">View Project <span>→</span></a>
+        </div>
+        <div class="proj-mock">
+          <div class="mock">
+            <div class="mock-bar"><s></s><s></s><s></s></div>
+            <div class="mock-body">
+              <div class="m-nav"></div>
+              <div class="m-grid">
+                <div></div><div></div><div></div><div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gym App -->
+      <div class="proj-row proj-alt reveal" data-delay="100">
+        <div class="proj-info">
+          <div class="proj-head">
+            <span class="proj-n">02</span>
+            <span class="proj-tag">Fitness App</span>
+          </div>
+          <h3 class="proj-title">Iron Temple</h3>
+          <p class="body">
+            They say the body is a temple — I built the digital blueprint. A gym application that
+            tracks workouts the way a diary tracks memories: faithfully, beautifully, with room for
+            growth. Workout plans, progress logging, and a UI that motivates before the first rep
+            even begins. Every pixel here leans forward.
+          </p>
+          <div class="proj-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#" class="proj-link">View Project <span>→</span></a>
+        </div>
+        <div class="proj-mock">
+          <div class="mock mock-dk">
+            <div class="mock-bar"><s></s><s></s><s></s></div>
+            <div class="mock-body">
+              <div class="m-hero"></div>
+              <div class="m-stats"><div></div><div></div><div></div></div>
+              <div class="m-prog"></div>
+              <div class="m-list"><div></div><div></div><div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coca-Cola Clone -->
+      <div class="proj-row reveal" data-delay="200">
+        <div class="proj-info">
+          <div class="proj-head">
+            <span class="proj-n">03</span>
+            <span class="proj-tag">Brand Clone · Study</span>
+          </div>
+          <h3 class="proj-title">The Classic Fizz</h3>
+          <p class="body">
+            An homage to one of history's most iconic brands — rebuilt pixel by pixel, curve
+            by curve. A study in the alchemy of brand identity: how red becomes joy, how a logo
+            becomes a feeling, how a website can make you thirsty. Every animation deliberate.
+            Every scroll, a sip. This is not imitation — it is deep respect made visible.
+          </p>
+          <div class="proj-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#" class="proj-link">View Project <span>→</span></a>
+        </div>
+        <div class="proj-mock">
+          <div class="mock mock-red">
+            <div class="mock-bar"><s></s><s></s><s></s></div>
+            <div class="mock-body">
+              <div class="m-cola-hero"></div>
+              <div class="m-cola-wave"></div>
+              <div class="m-cola-body"><div></div><div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ AMAZANI ══════════════════════════ -->
+  <section id="amazani" class="section amazani">
+    <div class="amazani-bg-word" aria-hidden="true">AMAZANI</div>
+    <div class="wrap">
+      <div class="eyebrow reveal" style="--ey-color: var(--sage-light);">
+        <span class="ey-num">04</span>
+        <span class="ey-line"></span>
+        <span class="ey-label">Fashion House</span>
+      </div>
+
+      <div class="amazani-grid">
+        <div class="am-text reveal">
+          <h2 class="am-heading"><em>Amazani</em></h2>
+          <blockquote class="am-quote">
+            "Dressed in yesterday's spirit,<br/>walking into tomorrow."
+          </blockquote>
+          <p class="body">
+            Amazani is more than a fashion brand — it is a declaration. Born from the belief
+            that clothing is the first language we speak before words leave our mouths, Amazani
+            weaves vintage aesthetics with contemporary African identity. Every stitch a sentence.
+            Every silhouette, a story.
+          </p>
+          <p class="body">
+            The brand lives at the intersection of old-school nostalgia and bold modernity —
+            thrift-store dreams tailored to perfection, colours borrowed from warm Nairobi
+            afternoons and the quiet drama of Kenyan earth. To wear Amazani is to wear a poem.
+          </p>
+          <a href="mailto:jerryrowlins24@gmail.com?subject=Amazani%20Enquiry"
+             class="btn btn-sage">Enquire About Amazani →</a>
+        </div>
+
+        <div class="am-card-wrap reveal">
+          <div class="am-card">
+            <div class="am-badge"><span>A</span></div>
+            <p class="am-name">Amazani</p>
+            <p class="am-sub">Est. 2024 · Nairobi, Kenya</p>
+            <div class="am-rule"></div>
+            <p class="am-motto">Vintage Soul.<br/>Modern Thread.<br/>African Heart.</p>
+          </div>
+          <div class="am-tags">
+            <span>Vintage</span><span>Streetwear</span>
+            <span>African Identity</span><span>Thrift Culture</span><span>Old-school</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ PASSIONS ══════════════════════════ -->
+  <section id="passions" class="section passions">
+    <div class="wrap">
+      <div class="eyebrow reveal">
+        <span class="ey-num">05</span>
+        <span class="ey-line"></span>
+        <span class="ey-label">Beyond the Screen</span>
+      </div>
+      <h2 class="s-title centered reveal">The other rooms<br/><em>I live in.</em></h2>
+
+      <div class="passion-grid">
+        <div class="passion-card reveal" data-delay="0">
+          <span class="p-icon">📷</span>
+          <h3>Photography</h3>
+          <p>Every photograph is a door held open — a moment that agreed to stay still while
+          the world kept moving. I chase golden hour, candid truths, and the quiet drama of
+          ordinary things.</p>
+        </div>
+        <div class="passion-card reveal" data-delay="80">
+          <span class="p-icon">🎵</span>
+          <h3>Music</h3>
+          <p>Music is the language my code sometimes speaks. From old soul vinyls crackling
+          to Afrobeat under Nairobi stars — rhythm lives in everything I build and wear.</p>
+        </div>
+        <div class="passion-card reveal" data-delay="160">
+          <span class="p-icon">✒️</span>
+          <h3>Poetry</h3>
+          <p>I write in the margins of late nights. Poetry is where I process the world —
+          each line a small attempt to say the unsayable, to light a candle in silence.</p>
+        </div>
+        <div class="passion-card reveal" data-delay="240">
+          <span class="p-icon">🎨</span>
+          <h3>3D Art</h3>
+          <p>In Blender, I play God with geometry. Sculpting from nothing, I build mountains,
+          objects, and impossible rooms — places that exist only in render and in dream.</p>
+        </div>
+        <div class="passion-card reveal" data-delay="320">
+          <span class="p-icon">👔</span>
+          <h3>Fashion</h3>
+          <p>Fashion is philosophy made wearable. The vintage aesthetic is my native tongue —
+          I speak in denim, in earth tones, in silhouettes that whisper of decades past.</p>
+        </div>
+        <div class="passion-card reveal" data-delay="400">
+          <span class="p-icon">🎬</span>
+          <h3>Video Editing</h3>
+          <p>A cut at the right moment is more powerful than a thousand words. I edit
+          the way a poet revises — searching for the version that finally says exactly what it means.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ CONTACT ══════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="wrap">
+      <div class="eyebrow reveal">
+        <span class="ey-num">06</span>
+        <span class="ey-line"></span>
+        <span class="ey-label">Let's Connect</span>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info Column -->
+        <div class="c-info reveal">
+          <h2 class="s-title">
+            Every great thing<br/><em>begins with hello.</em>
+          </h2>
+          <p class="body">
+            Whether you have a project that needs a soul, a brand that needs a voice,
+            or simply a wild idea you've been carrying like a matchstick waiting for
+            tinder — I want to hear it. Let's make something unforgettable.
+          </p>
+
+          <div class="c-links">
+            <a href="mailto:jerryrowlins24@gmail.com" class="c-link">
+              <span class="c-ico">✉</span>
+              <div>
+                <small>Email</small>
+                <strong>jerryrowlins24@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="tel:+254110563865" class="c-link">
+              <span class="c-ico">☎</span>
+              <div>
+                <small>Phone / WhatsApp</small>
+                <strong>+254 110 563 865</strong>
+              </div>
+            </a>
+
+            <a href="https://github.com/jerryrowlins" target="_blank" rel="noopener" class="c-link">
+              <span class="c-ico">⌥</span>
+              <div>
+                <small>GitHub</small>
+                <strong>@jerryrowlins</strong>
+              </div>
+            </a>
+
+            <div class="c-link c-static">
+              <span class="c-ico">📍</span>
+              <div>
+                <small>Location</small>
+                <strong>Nairobi, Kenya</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="c-form-wrap reveal">
+          <!--
+          ╔═══════════════════════════════════════════════╗
+          ║  HOW THE FORM WORKS (Formspree)               ║
+          ║  ─────────────────────────────────────────── ║
+          ║  1. Go to  https://formspree.io               ║
+          ║  2. Click "Get Started" → sign up free        ║
+          ║  3. Click "+ New Form"                        ║
+          ║  4. Name it "Portfolio Contact"               ║
+          ║  5. Set email to jerryrowlins24@gmail.com     ║
+          ║  6. Copy your Form ID (looks like: xrgpkqnb) ║
+          ║  7. In the action="" below, replace           ║
+          ║     YOUR_FORMSPREE_ID with your actual ID     ║
+          ║                                               ║
+          ║  That's it. Messages land in your Gmail. ✓   ║
+          ╚═══════════════════════════════════════════════╝
+          -->
+          <form
+            id="contactForm"
+            class="c-form"
+            action="https://formspree.io/f/xlgwveqw"
+            method="POST"
+            novalidate
+          >
+            <!-- Formspree config via hidden fields -->
+            <input type="hidden" name="_subject"
+                   value="✦ New portfolio message from {name}" />
+            <!-- Honeypot anti-spam -->
+            <input type="text" name="_gotcha"
+                   style="display:none" tabindex="-1" autocomplete="off"/>
+
+            <div class="f-group">
+              <label for="f-name">Your Name <abbr title="required">*</abbr></label>
+              <input type="text"  id="f-name"    name="name"
+                     placeholder="Who am I speaking with?" required autocomplete="name"/>
+              <span class="f-err" id="e-name"></span>
+            </div>
+
+            <div class="f-group">
+              <label for="f-email">Email Address <abbr title="required">*</abbr></label>
+              <input type="email" id="f-email"   name="email"
+                     placeholder="Where shall I write back?" required autocomplete="email"/>
+              <span class="f-err" id="e-email"></span>
+            </div>
+
+            <div class="f-group">
+              <label for="f-phone">Phone / WhatsApp</label>
+              <input type="tel"   id="f-phone"   name="phone"
+                     placeholder="+254 ..." autocomplete="tel"/>
+            </div>
+
+            <div class="f-group">
+              <label for="f-subject">What's this about?</label>
+              <select id="f-subject" name="subject">
+                <option value="" disabled selected>Choose a topic…</option>
+                <option>Web Development Project</option>
+                <option>UI/UX Design</option>
+                <option>3D / Blender Work</option>
+                <option>Amazani Fashion Brand</option>
+                <option>Photography</option>
+                <option>Video Editing</option>
+                <option>General Enquiry</option>
+                <option>Just saying hello 👋</option>
+              </select>
+            </div>
+
+            <div class="f-group">
+              <label for="f-message">Your Message <abbr title="required">*</abbr></label>
+              <textarea id="f-message" name="message" rows="5"
+                        placeholder="Say it like you mean it…" required></textarea>
+              <span class="f-err" id="e-message"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              <span class="btn-label">Send Message →</span>
+              <span class="btn-spin" aria-hidden="true"></span>
+            </button>
+
+            <div class="f-success" id="fSuccess" hidden aria-live="polite">
+              <span>✦</span>
+              <div>
+                <strong>Message received!</strong>
+                <p>Jerry will get back to you soon. Thank you for reaching out.</p>
+              </div>
+            </div>
+
+            <div class="f-fail" id="fFail" hidden aria-live="polite">
+              <span>✗</span>
+              <div>
+                <strong>Something went wrong.</strong>
+                <p>Email directly:
+                  <a href="mailto:jerryrowlins24@gmail.com">jerryrowlins24@gmail.com</a>
+                  or call <a href="tel:+254110563865">+254 110 563 865</a>
+                </p>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ FOOTER ══════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="f-name">Jerry Rowlins</p>
+      <p class="f-quote">"Code is the poetry of logic."</p>
+      <nav class="f-nav" aria-label="Footer links">
+        <a href="#about">About</a><span>·</span>
+        <a href="#projects">Works</a><span>·</span>
+        <a href="#amazani">Amazani</a><span>·</span>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="f-copy">
+        © 2024 Jerry Rowlins · Dedan Kimathi University · Nairobi, Kenya
+      </p>
+      <p class="f-built">
+        Handcrafted with curiosity, caffeine, and a vintage soul.
+      </p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
